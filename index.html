@@ -865,6 +865,53 @@ footer{background:var(--fg);color:var(--cream);padding:4rem 0 2rem}
 .faq-arr::before,.faq-arr::after{content:'';position:absolute;left:0;top:6px;width:14px;height:2px;background:var(--terra);border-radius:2px;transition:transform .25s}
 .faq-arr::after{transform:rotate(90deg)}
 .faq-arr.open::after{transform:rotate(0)}
+
+/* ── LIGHT THEME OVERRIDES ── */
+.earlybird{background:var(--tp)}
+.earlybird::before{background:repeating-linear-gradient(45deg,transparent,transparent 18px,rgba(30,58,40,.03) 18px,rgba(30,58,40,.03) 36px)}
+.earlybird-text{color:var(--inks)}
+.earlybird-text strong{color:var(--ink)}
+.progress-bar{background:rgba(30,58,40,.12)}
+.how{background:var(--wh)}
+.how-in .sec-lbl{background:rgba(30,58,40,.08);color:var(--fg)}
+.how-in .sec-title{color:var(--ink)}
+.how-sub{color:var(--inks)}
+.how-step{background:#fff;border:1px solid rgba(30,58,40,.1);box-shadow:0 1px 3px rgba(30,58,40,.05)}
+.how-step:hover{background:var(--cream)}
+.sb h3{color:var(--ink)}
+.sb p{color:var(--inks)}
+.step-pill,.step-pill.r{border-color:rgba(30,58,40,.2);color:rgba(30,58,40,.55)}
+.ticker{background:var(--wh);border-top:1px solid rgba(30,58,40,.08);border-bottom:1px solid rgba(30,58,40,.08)}
+.ti{color:rgba(30,58,40,.6)}
+.pip-a{background:rgba(30,58,40,.35)}
+.sp-l{background:var(--cream)}
+.sp-l .sec-lbl{background:rgba(30,58,40,.08);color:var(--fg)}
+.sp-l .sp-title{color:var(--ink)}
+.sp-l .sp-body{color:var(--inks)}
+.creator{background:var(--wh)}
+.creator::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='1' fill='rgba(30,58,40,.08)'/%3E%3C/svg%3E")}
+.creator-lbl,.creator-in .sec-lbl{background:rgba(30,58,40,.08);color:var(--fg)}
+.creator-text{color:var(--ink)}
+.creator-sig{color:rgba(30,58,40,.55)}
+footer{background:var(--parch);color:var(--ink)}
+.ft-brand-nm{color:var(--ink)}
+.ft-tag,.ft-brand p{color:var(--inks)}
+.ft-col-title,.ft-col h4{color:rgba(30,58,40,.55)}
+.ft-col a,.ft-col span,.ft-col ul li a{color:var(--inks)}
+.ft-col a:hover,.ft-col span:hover{color:var(--terra)}
+.ft-bottom{border-top-color:rgba(30,58,40,.12)}
+.ft-copy,.ft-tree{color:rgba(30,58,40,.5)}
+.po-sum{background:var(--cream);color:var(--ink)}
+.sum-row{border-top-color:rgba(30,58,40,.12)}
+.sum-total{border-top-color:rgba(30,58,40,.3)}
+.sum-note{color:var(--inks)}
+.creator-d4{display:flex;justify-content:center;align-items:flex-end;gap:1.75rem;margin-top:2.25rem}
+.creator-d4 img{height:64px;width:auto;display:block}
+.creator-d4 .d4-big{height:88px}
+.creator-link{display:inline-block;margin-top:2rem;font-family:var(--fh);font-weight:900;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);text-decoration:none}
+.creator-link:hover{text-decoration:underline}
+@media(min-width:1025px){.ft-grid{grid-template-columns:1.5fr 1fr 1fr 1fr}}
+@media(max-width:600px){.creator-d4{gap:1rem}.creator-d4 img{height:48px}.creator-d4 .d4-big{height:64px}}
 </style>
 </head>
 <body>
@@ -1119,6 +1166,22 @@ footer{background:var(--fg);color:var(--cream);padding:4rem 0 2rem}
 </section>
 
 <!-- FAQ -->
+<!-- CREATOR -->
+<div class="creator">
+  <div class="creator-in">
+    <span class="creator-lbl">Behind the Game</span>
+    <p class="creator-text">&ldquo;I made The Future Farmer Card Game out of a love for nature and forests, years working in rural development, and a personal project to restore a small piece of land. I wanted a game that brought those worlds together &mdash; something fun to play with family and friends, but rooted in the real choices that farmers and land stewards face every day.&rdquo;</p>
+    <span class="creator-sig">Marcelo Rezende, Creator</span>
+    <div class="creator-d4" role="img" aria-label="Forester, Developer, Researcher">
+      <img class="d4-big" src="img/pyramids/d4-big.svg" alt="">
+      <img src="img/pyramids/d4-forester.svg" alt="">
+      <img src="img/pyramids/d4-developer.svg" alt="">
+      <img src="img/pyramids/d4-researcher.svg" alt="">
+    </div>
+    <a class="creator-link" href="https://marcelorezende.github.io/terrafirme/#developer">Meet the forester at TerraFirme &rarr;</a>
+  </div>
+</div>
+
 <section class="faq" id="faq">
   <div class="faq-in">
     <div class="faq-hd">
@@ -1158,6 +1221,13 @@ footer{background:var(--fg);color:var(--cream);padding:4rem 0 2rem}
       <a href="#faq" data-k="nav_faq">FAQ</a>
       <a href="#" data-privacy data-k="ft_priv">Privacy Policy</a>
       <a href="#" data-contact data-k="ft_con">Contact</a>
+    </div>
+    <div class="ft-col">
+      <div class="ft-col-title">TerraFirme</div>
+      <a href="https://marcelorezende.github.io/terrafirme/">TerraFirme website</a>
+      <a href="https://marcelorezende.github.io/terrafirme/pages/the-grove.html">The Grove</a>
+      <a href="https://marcelorezende.github.io/terrafirme/pages/future-farm-fund.html">Future Farm Fund</a>
+      <a href="https://marcelorezende.github.io/terrafirme/pages/for-schools.html">For Schools</a>
     </div>
   </div>
   <div class="ft-bottom">
