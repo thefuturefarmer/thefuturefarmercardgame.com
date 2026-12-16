@@ -793,7 +793,11 @@ footer{background:var(--fg);color:var(--cream);padding:4rem 0 2rem}
 .po{background:var(--parch);padding:6rem 0}
 .po-hd{max-width:640px;margin-bottom:2.5rem}
 .po-intro{font-family:var(--fs);font-style:italic;font-size:1rem;color:var(--inks);line-height:1.7;margin-top:1rem}
-.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-bottom:2.5rem}
+.tier-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-bottom:2.5rem}
+.tier-contact{text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.tier-ask{font-size:1.6rem!important;line-height:1.2}
+.tier-cta{margin-top:auto;padding-top:1rem;font-family:var(--fh);font-weight:900;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--terra)}
+.tier-contact:hover .tier-cta{text-decoration:underline}
 .tier-card{position:relative;display:block;cursor:pointer;background:var(--wh);
   border:2px solid rgba(30,58,40,.12);border-radius:12px;padding:1.75rem 1.5rem 1.5rem;
   transition:border-color .2s,box-shadow .2s,transform .2s}
@@ -1043,28 +1047,17 @@ footer{background:var(--fg);color:var(--cream);padding:4rem 0 2rem}
           <li data-k="t1_f3">Tuck box</li>
         </ul>
       </label>
-      <label class="tier-card">
-        <input type="radio" name="tier" value="duo">
-        <div class="tier-nm" data-k="t2_nm">Family Duo</div>
-        <div class="tier-price"><small>&euro;</small>27</div>
-        <div class="tier-sub" data-k="t2_sub">2 decks &middot; save &euro;3</div>
-        <ul class="tier-feat">
-          <li data-k="t2_f1">2 complete decks</li>
-          <li data-k="t2_f2">2 illustrated rulebooks</li>
-          <li data-k="t2_f3">Bonus promo cards</li>
-        </ul>
-      </label>
-      <label class="tier-card">
-        <input type="radio" name="tier" value="school">
+      <a class="tier-card tier-contact" href="mailto:contact@thefuturefarmercardgame.com?subject=School%20Pack%20enquiry">
         <div class="tier-nm" data-k="t3_nm">School Pack</div>
-        <div class="tier-price"><small>&euro;</small>99</div>
-        <div class="tier-sub" data-k="t3_sub">8 decks &middot; save &euro;21</div>
+        <div class="tier-price tier-ask" data-k="t3_price">Contact us</div>
+        <div class="tier-sub" data-k="t3_sub">Special pricing for schools and groups</div>
         <ul class="tier-feat">
           <li data-k="t3_f1">8 decks, classroom-ready</li>
           <li data-k="t3_f2">Teacher&rsquo;s guide</li>
           <li data-k="t3_f3">Classroom exercises</li>
         </ul>
-      </label>
+        <span class="tier-cta" data-k="t3_cta">Email us &rarr;</span>
+      </a>
     </div>
 
     <div class="po-box">
@@ -1190,8 +1183,7 @@ po_lbl:"Pre-Order",po_title:"Be the First to<br>Grow the Future",
 po_intro:"Reserve your copy at the launch price. Nothing is charged today: when sales open, we&rsquo;ll email you a secure checkout link with your reservation ready.",
 t_pop:"Most popular",
 t1_nm:"Single Deck",t1_sub:"Launch price",t1_f1:"The complete card deck",t1_f2:"Illustrated rulebook",t1_f3:"Tuck box",
-t2_nm:"Family Duo",t2_sub:"2 decks &middot; save &euro;3",t2_f1:"2 complete decks",t2_f2:"2 illustrated rulebooks",t2_f3:"Bonus promo cards",
-t3_nm:"School Pack",t3_sub:"8 decks &middot; save &euro;21",t3_f1:"8 decks, classroom-ready",t3_f2:"Teacher&rsquo;s guide",t3_f3:"Classroom exercises",
+t3_nm:"School Pack",t3_price:"Contact us",t3_sub:"Special pricing for schools and groups",t3_cta:"Email us &rarr;",t3_f1:"8 decks, classroom-ready",t3_f2:"Teacher&rsquo;s guide",t3_f3:"Classroom exercises",
 sum_lbl:"Your reservation",sum_qty:"Quantity",sum_unit:"Unit price",sum_total:"Total at launch",
 sum_n1:"No payment today. Cancel any time.",sum_n2:"Shipping is calculated at checkout.",
 fm_t:"Reserve Your Copy",fm_s:"We&rsquo;ll email you when sales open.",fm_nm:"Your name",fm_em:"Email address",fm_co:"Country",
@@ -1215,8 +1207,7 @@ po_lbl:"Pré-venda",po_title:"Seja o Primeiro a<br>Cultivar o Futuro",
 po_intro:"Reserve a sua cópia ao preço de lançamento. Nada é cobrado hoje: quando as vendas abrirem, enviamos-lhe por e-mail um link de pagamento seguro com a sua reserva pronta.",
 t_pop:"Mais popular",
 t1_nm:"Baralho Individual",t1_sub:"Preço de lançamento",t1_f1:"O baralho completo",t1_f2:"Livro de regras ilustrado",t1_f3:"Caixa",
-t2_nm:"Duo Familiar",t2_sub:"2 baralhos &middot; poupe &euro;3",t2_f1:"2 baralhos completos",t2_f2:"2 livros de regras ilustrados",t2_f3:"Cartas promocionais de oferta",
-t3_nm:"Pack Escola",t3_sub:"8 baralhos &middot; poupe &euro;21",t3_f1:"8 baralhos, prontos para a sala de aula",t3_f2:"Guia do professor",t3_f3:"Exercícios para a sala de aula",
+t3_nm:"Pack Escola",t3_price:"Contacte-nos",t3_sub:"Preço especial para escolas e grupos",t3_cta:"Envie-nos um e-mail &rarr;",t3_f1:"8 baralhos, prontos para a sala de aula",t3_f2:"Guia do professor",t3_f3:"Exercícios para a sala de aula",
 sum_lbl:"A sua reserva",sum_qty:"Quantidade",sum_unit:"Preço unitário",sum_total:"Total no lançamento",
 sum_n1:"Sem pagamento hoje. Cancele quando quiser.",sum_n2:"Os portes são calculados no pagamento.",
 fm_t:"Reservar a Minha Cópia",fm_s:"Enviamos-lhe um e-mail quando as vendas abrirem.",fm_nm:"O seu nome",fm_em:"Endereço de e-mail",fm_co:"País",
@@ -1240,8 +1231,7 @@ po_lbl:"Preventa",po_title:"Sé el Primero en<br>Cultivar el Futuro",
 po_intro:"Reserva tu copia al precio de lanzamiento. Hoy no se cobra nada: cuando abran las ventas, te enviaremos por correo un enlace de pago seguro con tu reserva lista.",
 t_pop:"Más popular",
 t1_nm:"Baraja Individual",t1_sub:"Precio de lanzamiento",t1_f1:"La baraja completa",t1_f2:"Reglamento ilustrado",t1_f3:"Caja",
-t2_nm:"Dúo Familiar",t2_sub:"2 barajas &middot; ahorra &euro;3",t2_f1:"2 barajas completas",t2_f2:"2 reglamentos ilustrados",t2_f3:"Cartas promocionales de regalo",
-t3_nm:"Pack Escuela",t3_sub:"8 barajas &middot; ahorra &euro;21",t3_f1:"8 barajas, listas para el aula",t3_f2:"Guía del profesor",t3_f3:"Ejercicios para el aula",
+t3_nm:"Pack Escuela",t3_price:"Contáctanos",t3_sub:"Precio especial para escuelas y grupos",t3_cta:"Escríbenos &rarr;",t3_f1:"8 barajas, listas para el aula",t3_f2:"Guía del profesor",t3_f3:"Ejercicios para el aula",
 sum_lbl:"Tu reserva",sum_qty:"Cantidad",sum_unit:"Precio unitario",sum_total:"Total en el lanzamiento",
 sum_n1:"Sin pago hoy. Cancela cuando quieras.",sum_n2:"El envío se calcula al pagar.",
 fm_t:"Reservar Mi Copia",fm_s:"Te escribiremos cuando abran las ventas.",fm_nm:"Tu nombre",fm_em:"Correo electrónico",fm_co:"País",
@@ -1310,7 +1300,7 @@ function TF(btn){
 }
 
 // ── Pre-order: tier + quantity summary ──
-const TIERS={deck:{price:15,k:'t1_nm'},duo:{price:27,k:'t2_nm'},school:{price:99,k:'t3_nm'}};
+const TIERS={deck:{price:15,k:'t1_nm'}};
 let currentTier='deck', currentQty=1;
 document.querySelectorAll('input[name=tier]').forEach(r=>r.addEventListener('change',e=>{currentTier=e.target.value;updateSummary()}));
 function changeQty(d){currentQty=Math.max(1,Math.min(50,currentQty+d));updateSummary()}
