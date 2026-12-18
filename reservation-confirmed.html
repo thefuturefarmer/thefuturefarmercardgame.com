@@ -19,10 +19,15 @@ header{display:flex;align-items:center;justify-content:space-between;padding:1.1
 .langs{display:flex;gap:.25rem}
 .langs button{font:inherit;font-weight:800;font-size:.72rem;letter-spacing:.08em;border:0;background:none;color:var(--inks);opacity:.55;padding:.35rem .55rem;border-radius:4px;cursor:pointer}
 .langs button.on{background:var(--fg);color:var(--cream);opacity:1}
-main{flex:1;display:flex;align-items:center;justify-content:center;padding:3rem 1.5rem}
-.card{max-width:560px;width:100%;background:var(--wh);border:2px solid var(--fg);border-radius:12px;padding:2.5rem 2.25rem;text-align:center;box-shadow:0 12px 40px rgba(30,58,40,.1)}
-.tick{width:56px;height:56px;border-radius:50%;background:var(--fg);margin:0 auto 1.5rem;position:relative}
-.tick::after{content:'';position:absolute;left:20px;top:13px;width:12px;height:24px;border-right:4px solid var(--cream);border-bottom:4px solid var(--cream);transform:rotate(45deg)}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:2.5rem 1.25rem}
+.wrap{max-width:760px;width:100%}
+.card{width:100%;background:var(--wh);border:2px solid var(--fg);border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 12px 40px rgba(30,58,40,.1)}
+.banner{display:block;width:100%;height:auto;aspect-ratio:1200/460;object-fit:cover;border-bottom:2px solid var(--fg)}
+.body{padding:2rem 2.25rem 2.5rem}
+.thanks{font-family:var(--fh);font-style:normal;font-weight:900;font-size:1.05rem;color:var(--terra);margin-top:.4rem}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-top:1.5rem}
+.photos img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block}
+@media(max-width:600px){.photos{grid-template-columns:repeat(2,1fr)}.body{padding:1.5rem 1.25rem 2rem}h1{font-size:1.6rem}}
 .lbl{display:inline-block;font-weight:900;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);background:rgba(200,114,72,.12);padding:.3rem .6rem;border-radius:3px;margin-bottom:.9rem}
 h1{font-weight:900;font-size:2rem;line-height:1.15;color:var(--fg);margin-bottom:1rem}
 p{font-family:var(--fs);font-style:italic;font-size:1.02rem;line-height:1.7;color:var(--inks);margin-bottom:.9rem}
@@ -38,21 +43,32 @@ footer a{color:inherit}
   <div class="langs"><button data-l="en">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
 </header>
 <main>
-  <div class="card">
-    <div class="tick" aria-hidden="true"></div>
-    <span class="lbl" data-k="lbl">Reservation confirmed</span>
-    <h1 data-k="h">You&rsquo;re on the list!</h1>
-    <p data-k="p1">Your reservation is confirmed. It&rsquo;s free, and no payment has been taken.</p>
-    <p data-k="p2">We&rsquo;ve sent you a welcome email, and we&rsquo;ll email you a payment link when pre-orders open.</p>
-    <a class="btn" href="/" data-k="back">Back to the website &rarr;</a>
+  <div class="wrap">
+    <div class="card">
+      <img class="banner" src="/img/reserved/banner.jpg" width="1200" height="460" alt="The Future Farmer Card Game: your copy is reserved">
+      <div class="body">
+        <span class="lbl" data-k="lbl">Reservation confirmed</span>
+        <h1 data-k="h">You&rsquo;re on the list!</h1>
+        <p data-k="p1">Your reservation is confirmed.</p>
+        <p data-k="p2">We&rsquo;ve sent you a welcome email, and a payment link will arrive soon.</p>
+        <p class="thanks" data-k="ty">Thank you.</p>
+        <a class="btn" href="/" data-k="back">Back to the website &rarr;</a>
+      </div>
+    </div>
+    <div class="photos">
+      <img src="/img/reserved/box-and-cards.jpg" width="800" height="1000" loading="lazy" alt="The game box, rulebook and cards on a table">
+      <img src="/img/reserved/cards-on-table.jpg" width="800" height="1000" loading="lazy" alt="Fire Break, Irrigation and Orchard cards in play">
+      <img src="/img/reserved/box-back.jpg" width="800" height="1000" loading="lazy" alt="The back of the game box">
+      <img src="/img/reserved/hand-of-cards.jpg" width="800" height="1000" loading="lazy" alt="A hand of cards during a game">
+    </div>
   </div>
 </main>
 <footer><span data-k="q">Questions?</span> <a href="mailto:contact@thefuturefarmercardgame.com">contact@thefuturefarmercardgame.com</a></footer>
 <script>
 const T={
-en:{lbl:"Reservation confirmed",h:"You&rsquo;re on the list!",p1:"Your reservation is confirmed. It&rsquo;s free, and no payment has been taken.",p2:"We&rsquo;ve sent you a welcome email, and we&rsquo;ll email you a payment link when pre-orders open.",back:"Back to the website &rarr;",q:"Questions?",t:"Reservation confirmed · The Future Farmer Card Game"},
-pt:{lbl:"Reserva confirmada",h:"Est&aacute; na lista!",p1:"A sua reserva est&aacute; confirmada. &Eacute; gratuita e n&atilde;o foi feito nenhum pagamento.",p2:"Envi&aacute;mos-lhe um e-mail de boas-vindas e enviaremos um link de pagamento quando as pr&eacute;-vendas abrirem.",back:"Voltar ao site &rarr;",q:"D&uacute;vidas?",t:"Reserva confirmada · The Future Farmer Card Game"},
-es:{lbl:"Reserva confirmada",h:"&iexcl;Est&aacute;s en la lista!",p1:"Tu reserva est&aacute; confirmada. Es gratuita y no se ha realizado ning&uacute;n pago.",p2:"Te hemos enviado un correo de bienvenida y te enviaremos un enlace de pago cuando abran las preventas.",back:"Volver a la web &rarr;",q:"&iquest;Preguntas?",t:"Reserva confirmada · The Future Farmer Card Game"}};
+en:{lbl:"Reservation confirmed",h:"You&rsquo;re on the list!",p1:"Your reservation is confirmed.",p2:"We&rsquo;ve sent you a welcome email, and a payment link will arrive soon.",ty:"Thank you.",back:"Back to the website &rarr;",q:"Questions?",t:"Reservation confirmed · The Future Farmer Card Game"},
+pt:{lbl:"Reserva confirmada",h:"Est&aacute; na lista!",p1:"A sua reserva est&aacute; confirmada.",p2:"Envi&aacute;mos-lhe um e-mail de boas-vindas, e o link de pagamento chegar&aacute; em breve.",ty:"Obrigado.",back:"Voltar ao site &rarr;",q:"D&uacute;vidas?",t:"Reserva confirmada · The Future Farmer Card Game"},
+es:{lbl:"Reserva confirmada",h:"&iexcl;Est&aacute;s en la lista!",p1:"Tu reserva est&aacute; confirmada.",p2:"Te hemos enviado un correo de bienvenida, y el enlace de pago llegar&aacute; pronto.",ty:"Gracias.",back:"Volver a la web &rarr;",q:"&iquest;Preguntas?",t:"Reserva confirmada · The Future Farmer Card Game"}};
 function L(l){
   if(!T[l]) l='en';
   document.documentElement.lang=l;
