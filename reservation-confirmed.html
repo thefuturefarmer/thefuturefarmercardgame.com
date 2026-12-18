@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reservation confirmed · The Future Farmer Card Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#1e3a28;--terra:#c87248;--cream:#f5e4d0;--ink:#1a2818;--inks:#3a4830;--wh:#fdfaf5;
+  --fh:"AzoSans","Avenir",system-ui,sans-serif;--fs:"Lora",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;font-family:var(--fh);background:var(--cream);color:var(--ink)}
+header{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 1.5rem;border-bottom:1.5px solid rgba(30,58,40,.12)}
+.logo{font-weight:900;font-size:.88rem;letter-spacing:.03em;text-transform:uppercase;color:var(--fg);text-decoration:none}
+.logo span{color:var(--terra)}
+.langs{display:flex;gap:.25rem}
+.langs button{font:inherit;font-weight:800;font-size:.72rem;letter-spacing:.08em;border:0;background:none;color:var(--inks);opacity:.55;padding:.35rem .55rem;border-radius:4px;cursor:pointer}
+.langs button.on{background:var(--fg);color:var(--cream);opacity:1}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:3rem 1.5rem}
+.card{max-width:560px;width:100%;background:var(--wh);border:2px solid var(--fg);border-radius:12px;padding:2.5rem 2.25rem;text-align:center;box-shadow:0 12px 40px rgba(30,58,40,.1)}
+.tick{width:56px;height:56px;border-radius:50%;background:var(--fg);margin:0 auto 1.5rem;position:relative}
+.tick::after{content:'';position:absolute;left:20px;top:13px;width:12px;height:24px;border-right:4px solid var(--cream);border-bottom:4px solid var(--cream);transform:rotate(45deg)}
+.lbl{display:inline-block;font-weight:900;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);background:rgba(200,114,72,.12);padding:.3rem .6rem;border-radius:3px;margin-bottom:.9rem}
+h1{font-weight:900;font-size:2rem;line-height:1.15;color:var(--fg);margin-bottom:1rem}
+p{font-family:var(--fs);font-style:italic;font-size:1.02rem;line-height:1.7;color:var(--inks);margin-bottom:.9rem}
+.btn{display:inline-block;margin-top:1rem;background:var(--terra);color:#fff;font-weight:900;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:.85rem 1.4rem;border-radius:6px}
+.btn:hover{background:#b5633d}
+footer{text-align:center;font-size:.75rem;color:var(--inks);opacity:.7;padding:1.5rem}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/">The Future Farmer <span>Card Game</span></a>
+  <div class="langs"><button data-l="en">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+</header>
+<main>
+  <div class="card">
+    <div class="tick" aria-hidden="true"></div>
+    <span class="lbl" data-k="lbl">Reservation confirmed</span>
+    <h1 data-k="h">You&rsquo;re on the list!</h1>
+    <p data-k="p1">Your reservation is confirmed. It&rsquo;s free, and no payment has been taken.</p>
+    <p data-k="p2">We&rsquo;ve sent you a welcome email, and we&rsquo;ll email you a payment link when pre-orders open.</p>
+    <a class="btn" href="/" data-k="back">Back to the website &rarr;</a>
+  </div>
+</main>
+<footer><span data-k="q">Questions?</span> <a href="mailto:contact@thefuturefarmercardgame.com">contact@thefuturefarmercardgame.com</a></footer>
+<script>
+const T={
+en:{lbl:"Reservation confirmed",h:"You&rsquo;re on the list!",p1:"Your reservation is confirmed. It&rsquo;s free, and no payment has been taken.",p2:"We&rsquo;ve sent you a welcome email, and we&rsquo;ll email you a payment link when pre-orders open.",back:"Back to the website &rarr;",q:"Questions?",t:"Reservation confirmed · The Future Farmer Card Game"},
+pt:{lbl:"Reserva confirmada",h:"Est&aacute; na lista!",p1:"A sua reserva est&aacute; confirmada. &Eacute; gratuita e n&atilde;o foi feito nenhum pagamento.",p2:"Envi&aacute;mos-lhe um e-mail de boas-vindas e enviaremos um link de pagamento quando as pr&eacute;-vendas abrirem.",back:"Voltar ao site &rarr;",q:"D&uacute;vidas?",t:"Reserva confirmada · The Future Farmer Card Game"},
+es:{lbl:"Reserva confirmada",h:"&iexcl;Est&aacute;s en la lista!",p1:"Tu reserva est&aacute; confirmada. Es gratuita y no se ha realizado ning&uacute;n pago.",p2:"Te hemos enviado un correo de bienvenida y te enviaremos un enlace de pago cuando abran las preventas.",back:"Volver a la web &rarr;",q:"&iquest;Preguntas?",t:"Reserva confirmada · The Future Farmer Card Game"}};
+function L(l){
+  if(!T[l]) l='en';
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-k]').forEach(e=>{e.innerHTML=T[l][e.dataset.k]});
+  const d=document.createElement('textarea');d.innerHTML=T[l].t;document.title=d.value;
+  document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+}
+document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>L(b.dataset.l)));
+const q=new URLSearchParams(location.search).get('lang');
+L((q||navigator.language||'en').slice(0,2).toLowerCase());
+</script>
+</body>
+</html>
