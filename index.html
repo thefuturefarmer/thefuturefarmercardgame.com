@@ -816,6 +816,7 @@ footer{background:var(--fg);color:var(--cream);padding:4rem 0 2rem}
 .tier-feat li{padding:.35rem 0 .35rem 1.3rem;position:relative;border-top:1px dashed rgba(30,58,40,.1)}
 .tier-feat li:first-child{border-top:0}
 .tier-feat li::before{content:"\2713";position:absolute;left:0;color:var(--terra);font-weight:900}
+#reserve{scroll-margin-top:80px}
 .po-box{display:grid;grid-template-columns:1fr 1.3fr;border-radius:12px;overflow:hidden;
   box-shadow:0 16px 48px rgba(30,58,40,.1);border:1px solid rgba(30,58,40,.08)}
 .po-sum{background:var(--fg);color:var(--cream);padding:2rem}
@@ -932,7 +933,7 @@ footer{background:var(--parch);color:var(--ink)}
       <button class="lb" onclick="L('pt')">PT</button>
       <button class="lb" onclick="L('es')">ES</button>
     </div>
-    <a href="#preorder" class="nav-cta" data-k="nav_cta">Pre-Order</a>
+    <a href="#reserve" class="nav-cta" data-k="nav_cta">Pre-Order</a>
   </div>
 </nav>
 
@@ -950,7 +951,7 @@ footer{background:var(--parch);color:var(--ink)}
       <p class="hero-desc" data-k="hero_tag">Build your farm. Generate ecosystem credits. Survive droughts, wildfires, and rivals. Grow the farm of tomorrow.</p>
 
       <div class="hero-actions">
-        <a href="#preorder" class="btn btn-am" data-k="hero_cta1">Reserve Your Copy</a>
+        <a href="#reserve" class="btn btn-am" data-k="hero_cta1">Reserve Your Copy</a>
         <a href="#how" class="btn btn-o" data-k="hero_cta2">How to Play</a>
       </div>
       <div class="hero-proof">
@@ -1113,7 +1114,7 @@ footer{background:var(--parch);color:var(--ink)}
       </a>
     </div>
 
-    <div class="po-box">
+    <div class="po-box" id="reserve">
       <div class="po-sum">
         <span class="sec-lbl" data-k="sum_lbl">Your reservation</span>
         <h3 id="sum-name">Single Deck</h3>
@@ -1215,7 +1216,7 @@ footer{background:var(--parch);color:var(--ink)}
       <a href="#story" data-k="nav_game">The Game</a>
       <a href="#how" data-k="nav_how">How to Play</a>
       <a href="#cards" data-k="nav_cards">Cards</a>
-      <a href="#preorder" data-k="nav_cta">Pre-Order</a>
+      <a href="#reserve" data-k="nav_cta">Pre-Order</a>
     </div>
     <div class="ft-col">
       <div class="ft-col-title" data-k="ft_inf">Info</div>
@@ -1240,7 +1241,7 @@ footer{background:var(--parch);color:var(--ink)}
 <!-- STICKY MOBILE CTA -->
 <div class="sticky" id="sticky-cta">
   <span class="sticky-note" data-k="sticky_note">Launch price &euro;20 &middot; No payment today</span>
-  <a href="#preorder" class="nav-cta" data-k="nav_cta">Pre-Order</a>
+  <a href="#reserve" class="nav-cta" data-k="nav_cta">Pre-Order</a>
 </div>
 
 <script>
@@ -1382,6 +1383,11 @@ function TF(btn){
 const TIERS={deck:{price:20,k:'t1_nm'}};
 let currentTier='deck', currentQty=1;
 document.querySelectorAll('input[name=tier]').forEach(r=>r.addEventListener('change',e=>{currentTier=e.target.value;updateSummary()}));
+// Clicking a pack card takes the visitor straight to the reservation form
+document.querySelectorAll('label.tier-card').forEach(c=>c.addEventListener('click',()=>{
+  document.getElementById('reserve').scrollIntoView({behavior:'smooth',block:'start'});
+  setTimeout(()=>document.getElementById('po-name').focus({preventScroll:true}),600);
+}));
 function changeQty(d){currentQty=Math.max(1,Math.min(50,currentQty+d));updateSummary()}
 function updateSummary(){
   const t=TIERS[currentTier];
