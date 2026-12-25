@@ -897,6 +897,35 @@ footer{background:var(--parch);color:var(--ink)}
 .creator-link:hover{text-decoration:underline}
 @media(min-width:1025px){.ft-grid{grid-template-columns:1.5fr 1fr 1fr 1fr}}
 @media(max-width:600px){.creator-d4{gap:1rem}.creator-d4 img{height:48px}.creator-d4 .d4-big{height:64px}}
+
+/* ── COMMUNITY: social embeds, loaded only after a click ── */
+.cm{background:var(--parch);padding:6rem 0;scroll-margin-top:60px}
+.cm-in{max-width:var(--max);margin:0 auto;padding:0 2.5rem}
+.cm-hd{display:grid;grid-template-columns:1fr 1.25fr;gap:1.5rem 4rem;align-items:end;margin-bottom:2.75rem}
+.cm-txt p{font-family:var(--fs);font-size:.95rem;line-height:1.8;color:var(--inks)}
+.cm-txt .cm-ask{font-size:.85rem;font-style:italic;margin-top:.5rem}
+.cm-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.cm-tags a,.cm-tags span{font-weight:800;font-size:.88rem;padding:.5rem .95rem;border-radius:99px;text-decoration:none;overflow-wrap:anywhere}
+.cm-tags a{background:var(--fg);color:var(--cream)}
+.cm-tags a:hover{background:var(--fg2)}
+.cm-tags span{border:1.5px solid rgba(30,58,40,.25);color:var(--fg)}
+.cm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.cm-card{background:var(--wh);border:1px solid rgba(30,58,40,.1);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.cm-stage{position:relative;height:480px;background:var(--fg)}
+.cm-stage img{width:100%;height:100%;object-fit:cover;display:block}
+.cm-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--wh)}
+.cm-gate{position:absolute;left:0;right:0;bottom:0;padding:5rem 1.25rem 1.25rem;text-align:center;
+  background:linear-gradient(transparent,rgba(20,38,26,.92) 45%)}
+.cm-gate .btn{padding:.9rem 1.4rem}
+.cm-gate p{font-size:.78rem;line-height:1.5;color:var(--cream);margin-top:.8rem}
+.cm-gate p a{color:var(--cream)}
+.cm-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem}
+.cm-foot h3{font-family:var(--fh);font-weight:900;font-size:1rem;color:var(--ink)}
+.cm-foot a{font-weight:700;font-size:.85rem;color:#a4532b;white-space:nowrap}
+.cm :focus-visible{outline:3px solid var(--terra2);outline-offset:2px}
+@media(max-width:900px){.cm-hd{grid-template-columns:1fr}.cm-grid{grid-template-columns:minmax(0,440px);justify-content:center}}
+@media(max-width:768px){.cm{padding:4rem 0}}
+@media(max-width:600px){.cm-in{padding:0 1.25rem}}
 </style>
 </head>
 <body>
@@ -1167,6 +1196,55 @@ footer{background:var(--parch);color:var(--ink)}
   </div>
 </div>
 
+<!-- COMMUNITY -->
+<section class="cm" id="community">
+  <div class="cm-in">
+    <div class="cm-hd">
+      <div>
+        <span class="sec-lbl sec-lbl-g" data-k="cm_lbl">Community</span>
+        <h2 class="sec-title dk" data-k="cm_t">Show Us<br>Your Farm</h2>
+      </div>
+      <div class="cm-txt">
+        <p data-k="cm_p">Playing the game, or growing something of your own? Take a photo or a video, tag us, and add our hashtag so other players can find it.</p>
+        <p class="cm-ask" data-k="cm_ask">We love to share your posts, and we always ask you first.</p>
+        <div class="cm-tags"><a href="https://www.instagram.com/thefuturefarmercardgame/">@thefuturefarmercardgame</a><span>#thefuturefarmer</span></div>
+      </div>
+    </div>
+    <div class="cm-grid">
+      <article class="cm-card">
+        <div class="cm-stage" data-embed="instagram">
+          <img src="img/reserved/hand-of-cards.jpg" alt="" loading="lazy">
+          <div class="cm-gate">
+            <button type="button" class="btn btn-am" data-k="cm_ig">See our posts</button>
+            <p data-k="cm_ign">This loads content from Instagram. <a href="privacy.html#embeds">Privacy</a></p>
+          </div>
+        </div>
+        <div class="cm-foot"><h3>Instagram</h3><a href="https://www.instagram.com/thefuturefarmercardgame/" data-k="cm_open">Open &rarr;</a></div>
+      </article>
+      <article class="cm-card">
+        <div class="cm-stage" data-embed="youtube">
+          <img src="img/reserved/box-and-cards.jpg" alt="" loading="lazy">
+          <div class="cm-gate">
+            <button type="button" class="btn btn-am" data-k="cm_yt">Watch our videos</button>
+            <p data-k="cm_ytn">This loads content from YouTube. <a href="privacy.html#embeds">Privacy</a></p>
+          </div>
+        </div>
+        <div class="cm-foot"><h3>YouTube</h3><a href="https://www.youtube.com/@thefuturefarmercardgame" data-k="cm_open">Open &rarr;</a></div>
+      </article>
+      <article class="cm-card">
+        <div class="cm-stage" data-embed="spotify">
+          <img src="img/reserved/cards-on-table.jpg" alt="" loading="lazy">
+          <div class="cm-gate">
+            <button type="button" class="btn btn-am" data-k="cm_sp">Play the music</button>
+            <p data-k="cm_spn">This loads content from Spotify. <a href="privacy.html#embeds">Privacy</a></p>
+          </div>
+        </div>
+        <div class="cm-foot"><h3>Spotify</h3><a href="https://open.spotify.com/playlist/4LbpOsxzhX3RchFhpn98rY" data-k="cm_open">Open &rarr;</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="faq" id="faq">
   <div class="faq-in">
     <div class="faq-hd">
@@ -1323,6 +1401,11 @@ Object.assign(T.en,{msg_soon:"Reservations open soon. The form will be switched 
 Object.assign(T.pt,{msg_soon:"As reservas abrem em breve. O formulário será ativado nos próximos dias."});
 Object.assign(T.es,{msg_soon:"Las reservas abren pronto. El formulario se activará en los próximos días."});
 
+// ── Community section ──
+Object.assign(T.en,{"cm_lbl": "Community", "cm_t": "Show Us<br>Your Farm", "cm_p": "Playing the game, or growing something of your own? Take a photo or a video, tag us, and add our hashtag so other players can find it.", "cm_ask": "We love to share your posts, and we always ask you first.", "cm_ig": "See our posts", "cm_yt": "Watch our videos", "cm_sp": "Play the music", "cm_open": "Open &rarr;", "cm_ign": "This loads content from Instagram. <a href=\"privacy.html#embeds\">Privacy</a>", "cm_ytn": "This loads content from YouTube. <a href=\"privacy.html#embeds\">Privacy</a>", "cm_spn": "This loads content from Spotify. <a href=\"privacy.html#embeds\">Privacy</a>"});
+Object.assign(T.pt,{"cm_lbl": "Comunidade", "cm_t": "Mostre-nos<br>a Sua Quinta", "cm_p": "Está a jogar, ou a cultivar algo seu? Tire uma fotografia ou faça um vídeo, identifique-nos e junte a nossa hashtag para que outros jogadores o encontrem.", "cm_ask": "Gostamos de partilhar as suas publicações e pedimos sempre autorização primeiro.", "cm_ig": "Ver publicações", "cm_yt": "Ver os vídeos", "cm_sp": "Ouvir a música", "cm_open": "Abrir &rarr;", "cm_ign": "Carrega conteúdo do Instagram. <a href=\"privacy.html#embeds\">Privacidade</a>", "cm_ytn": "Carrega conteúdo do YouTube. <a href=\"privacy.html#embeds\">Privacidade</a>", "cm_spn": "Carrega conteúdo do Spotify. <a href=\"privacy.html#embeds\">Privacidade</a>"});
+Object.assign(T.es,{"cm_lbl": "Comunidad", "cm_t": "Enséñanos<br>tu Granja", "cm_p": "¿Estás jugando, o cultivando algo tuyo? Haz una foto o un vídeo, etiquétanos y añade nuestro hashtag para que otros jugadores lo encuentren.", "cm_ask": "Nos encanta compartir tus publicaciones y siempre te pedimos permiso antes.", "cm_ig": "Ver publicaciones", "cm_yt": "Ver los vídeos", "cm_sp": "Escuchar la música", "cm_open": "Abrir &rarr;", "cm_ign": "Carga contenido de Instagram. <a href=\"privacy.html#embeds\">Privacidad</a>", "cm_ytn": "Carga contenido de YouTube. <a href=\"privacy.html#embeds\">Privacidad</a>", "cm_spn": "Carga contenido de Spotify. <a href=\"privacy.html#embeds\">Privacidad</a>"});
+
 // ── Site settings: fill these in to switch the features on ──
 const WAITLIST_ENDPOINT = 'https://2faee729.sibforms.com/serve/MUIFAN0-fVVRfBCgzZHo6GvG7RCIRojyIR3LDAoSl7eekeXhPmDim5ktZ2lVcVCtegDHcyQ_HApGFG100Pz3-rIRmL_2VbF7mIhIRBRJqWxK2mveLWYKKDdX99yWfc6FKdknCNPZ0ymkQuGVkG5Ecg0fkXpYlHJi0C3h8487X0znLaOsli0CgsaeBLa93o5w1m5y-LU7w1sGcAx0sA==';   // Brevo form "Website pre-order waitlist" (list #4, double opt-in)
 const PRIVACY_URL = '/privacy.html';         // privacy policy page
@@ -1429,6 +1512,24 @@ window.addEventListener('scroll',()=>{
   document.querySelectorAll('section[id]').forEach(s=>{if(window.scrollY>=s.offsetTop-100)c=s.id});
   document.querySelectorAll('.nav-links a').forEach(a=>{a.style.color=a.getAttribute('href')==='#'+c?'var(--fg)':''});
 },{passive:true});
+
+// Social embeds: nothing is requested from these services until the visitor clicks.
+// Each one shows the latest content by itself, so new posts need no edit here.
+const EMBEDS={
+  instagram:{title:'Instagram: @thefuturefarmercardgame',src:'https://www.instagram.com/thefuturefarmercardgame/embed/'},
+  // "UU…" is the channel's automatic uploads playlist (channel id UCT2E1_j_9LdB8Wma1j-ImkA)
+  youtube:{title:'YouTube: The Future Farmer Card Game',src:'https://www.youtube-nocookie.com/embed/videoseries?list=UUT2E1_j_9LdB8Wma1j-ImkA'},
+  spotify:{title:'Spotify: The Future Farmer Card Game',src:'https://open.spotify.com/embed/playlist/4LbpOsxzhX3RchFhpn98rY'}
+};
+document.querySelectorAll('[data-embed]').forEach(stage=>stage.querySelector('button').addEventListener('click',()=>{
+  const f=document.createElement('iframe');
+  f.title=EMBEDS[stage.dataset.embed].title;
+  f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write';
+  f.referrerPolicy='strict-origin-when-cross-origin'; // YouTube refuses to play without a referrer
+  f.src=EMBEDS[stage.dataset.embed].src;
+  stage.replaceChildren(f);
+  f.focus();
+}));
 
 L('en');
 </script>
