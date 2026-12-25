@@ -969,7 +969,7 @@ footer{background:var(--parch);color:var(--ink)}
       </div>
       <div class="hero-proof">
         <span class="proof-dot"></span>
-        <span data-k="hero_proof">Launch price &euro;20 &middot; No payment today</span>
+        <span data-k="hero_proof">Launch price &euro;19.90 &middot; No payment today</span>
       </div>
       <a href="#story" class="hero-scroll-link">
         <svg width="14" height="18" viewBox="0 0 14 18" fill="none"><rect x=".75" y=".75" width="12.5" height="16.5" rx="6.25" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="5.5" r="1.75" fill="currentColor"/></svg>
@@ -1106,7 +1106,7 @@ footer{background:var(--parch);color:var(--ink)}
         <input type="radio" name="tier" value="deck" checked>
         <span class="tier-ribbon" data-k="t_pop">Most popular</span>
         <div class="tier-nm" data-k="t1_nm">Single Deck</div>
-        <div class="tier-price"><small>&euro;</small>20</div>
+        <div class="tier-price"><small>&euro;</small><span id="tier-deck-price">19.90</span></div>
         <div class="tier-sub" data-k="t1_sub">Launch price</div>
         <ul class="tier-feat">
           <li data-k="t1_f1">The complete card deck</li>
@@ -1138,8 +1138,8 @@ footer{background:var(--parch);color:var(--ink)}
             <button type="button" onclick="changeQty(1)" aria-label="Increase">+</button>
           </div>
         </div>
-        <div class="sum-row"><span data-k="sum_unit">Unit price</span><span id="sum-unit">&euro;20</span></div>
-        <div class="sum-row sum-total"><span data-k="sum_total">Total at launch</span><span id="sum-total">&euro;20</span></div>
+        <div class="sum-row"><span data-k="sum_unit">Unit price</span><span id="sum-unit">&euro;19.90</span></div>
+        <div class="sum-row sum-total"><span data-k="sum_total">Total at launch</span><span id="sum-total">&euro;19.90</span></div>
         <p class="sum-note" data-k="sum_n1">No payment today. Cancel any time.</p>
         <p class="sum-note" data-k="sum_n2">Free shipping within Europe. Outside Europe? Contact us.</p>
       </div>
@@ -1302,7 +1302,7 @@ footer{background:var(--parch);color:var(--ink)}
 
 <!-- STICKY MOBILE CTA -->
 <div class="sticky" id="sticky-cta">
-  <span class="sticky-note" data-k="sticky_note">Launch price &euro;20 &middot; No payment today</span>
+  <span class="sticky-note" data-k="sticky_note">Launch price &euro;19.90 &middot; No payment today</span>
   <a href="#reserve" class="nav-cta" data-k="nav_cta">Pre-Order</a>
 </div>
 
@@ -1318,7 +1318,7 @@ es:{nav_about:"Sobre el juego",nav_cards:"Cartas",nav_how:"C\u00f3mo Jugar",nav_
 // ── One-page copy (merged over the original strings above) ──
 Object.assign(T.en,{
 nav_game:"The Game",nav_how:"How to Play",nav_cards:"Cards",nav_faq:"FAQ",nav_cta:"Pre-Order",
-hero_cta1:"Reserve Your Copy",hero_cta2:"How to Play",hero_proof:"Launch price &euro;20 &middot; No payment today",
+hero_cta1:"Reserve Your Copy",hero_cta2:"How to Play",hero_proof:"Launch price &euro;19.90 &middot; No payment today",
 po_lbl:"Pre-Order",po_title:"Be the First to<br>Grow the Future",
 po_intro:"Reserve your copy at the launch price. Nothing is charged today: when sales open, we&rsquo;ll email you a secure checkout link with your reservation ready.",
 t_pop:"Most popular",
@@ -1335,14 +1335,14 @@ msg_err:"Something went wrong. Please try again in a moment.",
 msg_inv:"Please fill in your name, a valid email and your country, and tick the consent box.",
 po_tree:"&#127795; Every copy sold plants a native tree.",
 ft_nav:"The Game",ft_music:"Spotify Playlist",ft_inf:"Info",ft_tree:"&#127807; Every copy plants a native tree",
-sticky_note:"Launch price &euro;20 &middot; No payment today",
+sticky_note:"Launch price &euro;19.90 &middot; No payment today",
 q4a:"We&rsquo;ll announce the shipping date to everyone who reserved, and you&rsquo;ll receive tracking by email. People on the reservation list are first in the queue.",
 q9a:"The game is currently available in English. Portuguese, Spanish and other translations are planned.",
 q12a:"No. Reserving holds your copy at the launch price with no payment taken. When sales open, we&rsquo;ll email you a secure checkout link. You can cancel any time before then."
 });
 Object.assign(T.pt,{
 nav_game:"O Jogo",nav_how:"Como Jogar",nav_cards:"Cartas",nav_faq:"Perguntas",nav_cta:"Pré-venda",
-hero_cta1:"Reservar a Minha Cópia",hero_cta2:"Como Jogar",hero_proof:"Preço de lançamento &euro;20 &middot; Sem pagamento hoje",
+hero_cta1:"Reservar a Minha Cópia",hero_cta2:"Como Jogar",hero_proof:"Preço de lançamento &euro;19,90 &middot; Sem pagamento hoje",
 po_lbl:"Pré-venda",po_title:"Seja o Primeiro a<br>Cultivar o Futuro",
 po_intro:"Reserve a sua cópia ao preço de lançamento. Nada é cobrado hoje: quando as vendas abrirem, enviamos-lhe por e-mail um link de pagamento seguro com a sua reserva pronta.",
 t_pop:"Mais popular",
@@ -1359,14 +1359,14 @@ msg_err:"Algo correu mal. Tente novamente dentro de momentos.",
 msg_inv:"Preencha o nome, um e-mail válido e o país, e assinale a caixa de consentimento.",
 po_tree:"&#127795; Cada cópia vendida planta uma árvore nativa.",
 ft_nav:"O Jogo",ft_music:"Playlist no Spotify",ft_inf:"Informações",ft_tree:"&#127807; Cada cópia planta uma árvore nativa",
-sticky_note:"Preço de lançamento &euro;20 &middot; Sem pagamento hoje",
+sticky_note:"Preço de lançamento &euro;19,90 &middot; Sem pagamento hoje",
 q4a:"Vamos anunciar a data de envio a todos os que reservaram, e receberá o código de seguimento por e-mail. Quem está na lista de reservas é o primeiro a receber.",
 q9a:"O jogo está disponível em inglês. Estão planeadas traduções para português, espanhol e outras línguas.",
 q12a:"Não. A reserva guarda a sua cópia ao preço de lançamento, sem qualquer pagamento. Quando as vendas abrirem, enviamos-lhe um link de pagamento seguro. Pode cancelar a qualquer momento até lá."
 });
 Object.assign(T.es,{
 nav_game:"El Juego",nav_how:"Cómo Jugar",nav_cards:"Cartas",nav_faq:"Preguntas",nav_cta:"Preventa",
-hero_cta1:"Reservar Mi Copia",hero_cta2:"Cómo Jugar",hero_proof:"Precio de lanzamiento &euro;20 &middot; Sin pago hoy",
+hero_cta1:"Reservar Mi Copia",hero_cta2:"Cómo Jugar",hero_proof:"Precio de lanzamiento &euro;19,90 &middot; Sin pago hoy",
 po_lbl:"Preventa",po_title:"Sé el Primero en<br>Cultivar el Futuro",
 po_intro:"Reserva tu copia al precio de lanzamiento. Hoy no se cobra nada: cuando abran las ventas, te enviaremos por correo un enlace de pago seguro con tu reserva lista.",
 t_pop:"Más popular",
@@ -1383,7 +1383,7 @@ msg_err:"Algo salió mal. Inténtalo de nuevo en un momento.",
 msg_inv:"Indica tu nombre, un correo válido y tu país, y marca la casilla de consentimiento.",
 po_tree:"&#127795; Cada copia vendida planta un árbol nativo.",
 ft_nav:"El Juego",ft_music:"Playlist en Spotify",ft_inf:"Información",ft_tree:"&#127807; Cada copia planta un árbol nativo",
-sticky_note:"Precio de lanzamiento &euro;20 &middot; Sin pago hoy",
+sticky_note:"Precio de lanzamiento &euro;19,90 &middot; Sin pago hoy",
 q4a:"Anunciaremos la fecha de envío a todos los que reservaron, y recibirás el seguimiento por correo. Quienes están en la lista de reservas son los primeros.",
 q9a:"El juego está disponible en inglés. Hay traducciones previstas al portugués, español y otros idiomas.",
 q12a:"No. La reserva guarda tu copia al precio de lanzamiento sin ningún pago. Cuando abran las ventas, te enviaremos un enlace de pago seguro. Puedes cancelar en cualquier momento antes."
@@ -1447,7 +1447,7 @@ function TF(btn){
 }
 
 // ── Pre-order: tier + quantity summary ──
-const TIERS={deck:{price:20,k:'t1_nm'}};
+const TIERS={deck:{price:19.90,k:'t1_nm'}};
 let currentTier='deck', currentQty=1;
 document.querySelectorAll('input[name=tier]').forEach(r=>r.addEventListener('change',e=>{currentTier=e.target.value;updateSummary()}));
 // Clicking a pack card takes the visitor straight to the reservation form
@@ -1456,12 +1456,15 @@ document.querySelectorAll('label.tier-card').forEach(c=>c.addEventListener('clic
   setTimeout(()=>document.getElementById('po-name').focus({preventScroll:true}),600);
 }));
 function changeQty(d){currentQty=Math.max(1,Math.min(50,currentQty+d));updateSummary()}
+// Two decimals, with a decimal comma in Portuguese and Spanish
+function fmtPrice(n){const s=n.toFixed(2);return CL==='en'?s:s.replace('.',',')}
 function updateSummary(){
   const t=TIERS[currentTier];
   document.getElementById('sum-name').innerHTML=T[CL][t.k];
   document.getElementById('sum-qty').textContent=currentQty;
-  document.getElementById('sum-unit').textContent='€'+t.price;
-  document.getElementById('sum-total').textContent='€'+(t.price*currentQty);
+  document.getElementById('tier-deck-price').textContent=fmtPrice(TIERS.deck.price);
+  document.getElementById('sum-unit').textContent='€'+fmtPrice(t.price);
+  document.getElementById('sum-total').textContent='€'+fmtPrice(t.price*currentQty);
 }
 
 // ── Pre-order: submit to the email list ──
